@@ -1,6 +1,6 @@
-# kececicurve
+# Keçeci Curve (kececicurve, Keçeci Eğrisi)
 
-# Keçeci Curve (kececicurve, Keçeci Eğrisi) <img src="docs/logo.jpg" alt="Keçeci Curve (kececicurve, Keçeci Eğrisi)" align="right" height="140"/>
+## Keçeci Curve (kececicurve, Keçeci Eğrisi) <img src="docs/logo.jpg" alt="Keçeci Curve (kececicurve, Keçeci Eğrisi)" align="right" height="140"/>
 
 [![PyPI version](https://badge.fury.io/py/kececicurve.svg)](https://badge.fury.io/py/kececicurve/)
 [![License: AGPL](https://img.shields.io/badge/License-AGPL-yellow.svg)](https://opensource.org/licenses/AGPL)
@@ -107,10 +107,25 @@ Bu depo aynı zamanda Hilbert, Morton, Moore ve Sierpinski eğrilerini de içeri
   - Çiçek desenleri, galaksi sarmalları, kar taneleri, mandalalar, fraktal ağaçlar, deniz canlıları, sinir ağları, virüs kapsidleri ve kozmik ağ.
 
 - **🧩 Klasik Eğriler Desteği**
-  - Hilbert, Morton (Z‑order), Moore, Sierpinski eğrileri saf Python ile implemente edilmiştir.
+  - Hilbert, Morton (Z‑order), Moore, Sierpinski, Peano eğrileri saf Python ile implemente edilmiştir.
 
 - **⚡ Optimize Edilmiş Performans**
   - Sonuçları önbelleğe alan `KececiCurve` sınıfı sayesinde tekrarlı üretimlerde hız.
+
+### Kullanım Alanları Karşılaştırması/Usage Area Comparison
+
+| Kullanım Alanı/Usage Area                              | Keçeci    | Hilbert      | Morton      | Peano      | Moore       | Sierpinski  |
+|------------------------------------|-------------------------------|--------------|-------------|------------|-------------|-------------|
+| Veritabanı İndeksleme/Database Indexing                | ⭐⭐⭐    | ⭐⭐⭐⭐⭐   | ⭐⭐⭐⭐⭐ | ⭐⭐⭐     | ⭐⭐⭐⭐⭐  | ⭐⭐        |
+| Görüntü İşleme/Image Processing                        | ⭐⭐⭐⭐  | ⭐⭐⭐⭐⭐   | ⭐⭐⭐⭐   | ⭐⭐⭐⭐   | ⭐⭐⭐⭐⭐  | ⭐⭐        |
+| Kuantum Görselleştirme/Quantum Visualization           | ⭐⭐⭐⭐⭐| ⭐⭐         | ⭐⭐        | ⭐⭐       | ⭐⭐        | ⭐⭐        |
+| Prosedürel İçerik Üretimi/Procedural Content Generation| ⭐⭐⭐⭐⭐| ⭐⭐⭐       | ⭐⭐⭐      | ⭐⭐⭐     | ⭐⭐⭐      | ⭐⭐⭐      |
+| Bilimsel Simülasyon/Scientific Simulation              | ⭐⭐⭐⭐⭐| ⭐⭐⭐       | ⭐⭐⭐      | ⭐⭐⭐     | ⭐⭐⭐      | ⭐⭐⭐      |
+| Sanat ve Tasarım/Art & Design                          | ⭐⭐⭐⭐⭐| ⭐⭐         | ⭐          | ⭐⭐       | ⭐⭐         | ⭐⭐⭐⭐⭐ |
+| Kriptografi/Cryptography                               | ⭐⭐⭐⭐  | ⭐⭐⭐       | ⭐⭐⭐      | ⭐⭐⭐     | ⭐⭐⭐       | ⭐⭐       |
+| Yol Bulma/Pathfinding                                  | ⭐⭐⭐    | ⭐⭐⭐⭐⭐   | ⭐⭐⭐⭐    | ⭐⭐⭐⭐   | ⭐⭐⭐⭐⭐   | ⭐⭐       |
+| Eğitim ve Görselleştirme/Education & Visualization     | ⭐⭐⭐⭐⭐| ⭐⭐⭐⭐     | ⭐⭐⭐      | ⭐⭐⭐⭐   | ⭐⭐⭐⭐     | ⭐⭐⭐⭐   |
+| Harita ve CBS/GIS/Spatial Mapping                      | ⭐⭐⭐    | ⭐⭐⭐⭐⭐   | ⭐⭐⭐⭐⭐  | ⭐⭐⭐     | ⭐⭐⭐⭐⭐   | ⭐         |
 
 ---
 
@@ -254,8 +269,8 @@ gen.generate_curve()
 
 ```
 kececicurve/
-├── __init__.py               # Paket dışa aktarımları
-├── kececicurve.py            # Ana modül (tüm sınıflar ve fonksiyonlar)
+├── kececicurve/__init__.py               # Paket dışa aktarımları
+├── kececicurve/kececicurve.py            # Ana modül (tüm sınıflar ve fonksiyonlar)
 ├── README.md                 # Bu dosya
 ├── LICENSE                   # Lisans bilgisi
 └── pyproject.toml            # Paket yapılandırması
@@ -369,5 +384,4 @@ If this library was useful to you in your research, please cite us. Following th
 ```
 
 Keçeci, M. (2026). kececicurve. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19696338
-
 
