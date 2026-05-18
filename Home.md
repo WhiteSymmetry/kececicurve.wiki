@@ -272,7 +272,11 @@ Bu interaktif menü, **çiçek desenlerinden kuantum algoritmalarına** kadar 30
   🎮 OYUN / GAME
   --------------------------------------------------------------------
   61. 🐢 Kaplumbağa Ninja vs 🐇 Beyaz Tavşan Oyunu (Rastgele Sayı Tahmin)
-
+      
+  Decimation / Seyreltme
+  --------------------------------------------------------------------
+  62. Decimation / Seyreltme (RDP ve Distance Karşılaştırması)
+      
   --------------------------------------------------------------------
    0. Exit / Çıkış
 ======================================================================
@@ -445,6 +449,8 @@ If this library was useful to you in your research, please cite us. Following th
 ### APA
 
 ```
+
+Keçeci, M. (2026). Keçeci Eğrisi Âilesinin Yerellik Performansı ve Kuantum Durum Simülasyonlarındaki Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.20263326
 
 Keçeci, M. (2026). kececicurve. IEEE Dataport. https://dx.doi.org/10.21227/s756-cy21 
 
