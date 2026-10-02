@@ -276,6 +276,10 @@ Bu interaktif menü, **çiçek desenlerinden kuantum algoritmalarına** kadar 30
   Decimation / Seyreltme
   --------------------------------------------------------------------
   62. Decimation / Seyreltme (RDP ve Distance Karşılaştırması)
+
+  Julia Set
+  --------------------------------------------------------------------
+  63. Keçeci Eğrisi x Julia Set (kececicurve x Julia Set)
       
   --------------------------------------------------------------------
    0. Exit / Çıkış
@@ -449,6 +453,8 @@ If this library was useful to you in your research, please cite us. Following th
 ### APA
 
 ```
+
+Keçeci, M. (2026). Non-Lineer Alan Teorilerinden Topolojik Kuantum Hesaplamaya Karma Ardaşık Düzen Modellemesi ve Verimlilik Analizi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23096428
 
 Keçeci, M. (2026). Keçeci Eğrisi Âilesinin Yerellik Performansı ve Kuantum Durum Simülasyonlarındaki Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.20263326
 
